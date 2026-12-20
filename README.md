@@ -7,9 +7,9 @@ It is mildly useful to have a breakdown of the library as to understand better w
 
 ---
 
-I explored several resources in order to make this possible.
+I explored some resources in order to make this possible.
 
-Take a look at:
+In special, take a look at:
 
  - [TatriX's code](https://github.com/TatriX/cl-sdl2-tutorial)
 
@@ -27,4 +27,5 @@ I broke down these resources into as much of a barebones example as possible and
 
 > It is also worth saying why use and learn SDL2, I made this choice because I am interested in using the dynamic workflow of Lisp (specially with EMACS + SLIME which allows me to use SWANK so easily) to develop multimedia programs, maybe some math functions here, a physics simulator there and who knows, maybe I get good enough at this to make a game. No code was or will be written by AI in this repo because ... what would be the point?
 
+> delay-swank-test.lisp is a test to figure out how the compile feature of SLIME works, I will keep the explaination as brief as possible: When re-compiling a piece of code it can't stop and re-run a already running process, but it can change whatever is currently not being run, or rather, it doesn't stop running process when they get re-compiled. So if your main loop is minimal and is really just calling other functions you can alter these functions and when they get called the new version will be called, but you won't be able to alter this loop while it is running. Play around with the 3 ways of looping format to see it in practice.
 ---
