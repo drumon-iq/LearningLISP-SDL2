@@ -17,6 +17,8 @@ Take a look at:
 
  - [The tutorial by Lazy Foo](https://lazyfoo.net/tutorials/SDL/)
 
+ - [An explanation of the first code of TatriX's, by TatriX](https://sudonull.com/post/91526-Common-Lisp-SDL2-Tutorial)
+
 > It is worth noting that TatriX's code is an implementation of Lazy Foo's tutorial
 
 I broke down these resources into as much of a barebones example as possible and built from there (we are still on the barebones phase).
