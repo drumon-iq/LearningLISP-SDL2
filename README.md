@@ -1,6 +1,8 @@
 
 # Learning how to use SDL2 on Common Lisp
 
+###### I am sorry I have fallen to the [dark side](https://github.com/emacs-evil/evil). It is too damn useful ;-;
+
 This repo just has some progressively more complex code examples of using the cl-sdl2 wrapper/library.
 
 It is mildly useful to have a breakdown of the library as to understand better what each section of the code is doing. I am using this for learning and future self reference (once it gets fat enough to do so).
