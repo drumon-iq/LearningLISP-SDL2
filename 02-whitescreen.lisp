@@ -1,4 +1,9 @@
 
+(defpackage :02-whitescreen
+  (:use :cl))
+
+(in-package :02-whitescreen)
+
 (require :sdl2)
 
 (defun run()

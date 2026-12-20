@@ -1,4 +1,9 @@
 
+(defpackage :03-wait-quit
+  (:use :cl))
+
+(in-package :03-wait-quit)
+
 (require :sdl2)
 
 (defun core-loop ()
