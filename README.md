@@ -7,6 +7,8 @@ This repo just has some progressively more complex code examples of using the cl
 
 It is mildly useful to have a breakdown of the library as to understand better what each section of the code is doing. I am using this for learning and future self reference (once it gets fat enough to do so).
 
+> I might need to do some pull requests to the repo, I think it is lacking some functionality for drawing polygons and could use some more examples.
+
 ---
 
 I explored some resources in order to make this possible.
@@ -23,7 +25,7 @@ In special, take a look at:
 
 > It is worth noting that TatriX's code is an implementation of Lazy Foo's tutorial
 
-I broke down these resources into as much of a barebones example as possible and built from there (we are still on the barebones phase).
+I broke down these resources into as much of a barebones example as possible and built from there.
 
 ---
 
