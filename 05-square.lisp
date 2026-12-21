@@ -1,13 +1,13 @@
 
-(defpackage :05-shapes
+(defpackage :05-square
   (:use :cl)
   (:export #:run))
 
-(in-package :05-shapes)
+(in-package :05-square)
 
 (require :sdl2)
 
-(defmacro with-renderer-loop ((&key (title "05 Shapes")
+(defmacro with-renderer-loop ((&key (title "05 Square")
                                  (window-w 640)
                                  (window-h 480))
                               &body body)
