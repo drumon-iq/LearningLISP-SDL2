@@ -7,7 +7,7 @@ This repo just has some progressively more complex code examples of using the cl
 
 It is mildly useful to have a breakdown of the library as to understand better what each section of the code is doing. I am using this for learning and future self reference (once it gets fat enough to do so).
 
-> I might need to do some pull requests to the repo, I think it is lacking some functionality for drawing polygons and could use some more examples.
+> I might need to do some pull requests to the cl-sdl2, I think it is lacking some functionality for drawing polygons and could use some more examples.
 
 ---
 
