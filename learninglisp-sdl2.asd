@@ -10,4 +10,6 @@
                (:file "04-line")
                (:file "05-square")
                (:file "06-keyb-in")
-               (:file "07-move-square")))
+               (:file "07-move-square")
+               (:file "08-polygon")
+               ))
