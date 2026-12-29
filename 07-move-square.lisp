@@ -26,7 +26,8 @@
      (sdl2:with-window (window
                         :title "07 Move Square"
                         :w 640
-                        :h 480)
+                        :h 480
+                        :flags '(:resizable))
        (sdl2:with-renderer (renderer window)
          (sdl2:with-event-loop (:method :poll)
            (:quit () t)

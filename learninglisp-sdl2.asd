@@ -3,7 +3,7 @@
   :version "0.0.6"
   :author "Arif D. B. R. <arifdbr@gmail.com>"
   :license "GPL 3"
-  :depends-on ("sdl2")
+  :depends-on ("sdl2" "cl-opengl")
   :components ((:file "01-barebones")
                (:file "02-whitescreen")
                (:file "03-wait-quit")
