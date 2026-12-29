@@ -10,10 +10,10 @@
                         :title "08 Polygon"
                         :w 640
                         :h 480
-                        :flags '(:resizable :shown :opengl))
+                        :flags '(:shown :opengl))
        (sdl2:with-gl-context (gl-context window)
          (sdl2:gl-make-current window gl-context)
-         (gl:viewport 0 0 800 600)
+         (gl:viewport 0 0 640 480)
          (gl:matrix-mode :projection)
          (gl:ortho -2 2 -2 2 -2 2)
          (gl:matrix-mode :modelview)
@@ -28,7 +28,7 @@
   (gl:clear :color-buffer)
   (gl:begin :triangles)
   (gl:color 1.0 0.0 0.0)
-  (gl:vertex 0.0 1.0)
+  (gl:vertex 1.0 1.0)
   (gl:vertex -1.0 1.0)
   (gl:vertex 1.0 -1.0)
   (gl:end)
